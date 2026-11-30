@@ -1,15 +1,11 @@
-# Hi I'm Ilya <img src="spin-dashie-nobg.gif" width="30">
+# <img src="spin-dashie-nobg.gif" width="30">
 
 <img src="spin-dashie-nobg.gif" width="120">
 
-### FUCK C++
+### <img src="smotritezvul.gif" width="90">
 * aaaaaaa
 * Rust
 * <img src="spin-dashie-nobg.gif" width="35"> a little bit
-
-### Contact:
-* **Discord:** `iamendernio`
-* **Email:** ilya.endernio@gmail.com
 
 ---
 
