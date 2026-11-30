@@ -1,8 +1,8 @@
 # <img src="spin-dashie-nobg.gif" width="30">
 
-<img src="spin-dashie-nobg.gif" width="120">
+<img src="spin-dashie-nobg.gif" width="125">
 
-### <img src="smotritezvul.gif" width="90">
+### <img src="smotritezvul.gif" width="125">
 * aaaaaaa
 * Rust
 * <img src="spin-dashie-nobg.gif" width="35"> a little bit
