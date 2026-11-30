@@ -2,7 +2,7 @@
 
 <img src="spin-dashie-nobg.gif" width="125">
 
-### <img src="smotritezvul.gif" width="125">
+### <img src="smotritezvul.gif" width="150">
 * aaaaaaa
 * Rust
 * <img src="spin-dashie-nobg.gif" width="35"> a little bit
